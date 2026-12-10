@@ -15,12 +15,6 @@ Renders a menu for the given menu ID.
     <ul class="flex items-center flex flex-nowrap whitespace-nowrap overflow-x-auto space-x-4">
       {{- partial "inline/menu/walk.html" (dict "page" $page "menuEntries" .) }}
 
-      <!-- Header logo starts here, needs work -->
-				<a href = "/">
-					<img src="fotos/fdc-logo.png" style="width: 140px; height: 85px;">
-				</a>
-<!-- Header logo stops here -->
-
     </ul>
   </nav>
 {{- end }}
