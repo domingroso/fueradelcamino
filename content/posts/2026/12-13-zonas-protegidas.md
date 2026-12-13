@@ -3,13 +3,13 @@ title: "La frágil línea del mar: Manejo de áreas protegidas en el Golfo de Fo
 date: 2026-12-13T08:10:05+07:00
 slug: /zonas-protegidas/
 description: Por José Onorio Cruz
-image: images/mineria-el-corpus-2.jpeg
+image: golfo-de-fonseca.jpg
 caption: Foto por José Onorio Cruz
 categories:
   - reportajes
 tags:
   - ecología
-  - choluteca
+  - feature
 draft: false
 ---
 _Por José Onorio Cruz_
