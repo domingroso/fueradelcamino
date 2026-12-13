@@ -114,12 +114,12 @@ Un área protegida es definida como un área de tierra y/o mar especialmente con
 
 Honduras, en su afán de ordenar el caos espléndido de sus selvas, de sus manglares y de sus cumbres, ha desplegado esfuerzos magníficos, casi heroicos, para clasificar sus áreas protegidas, sentando las bases de una taxonomía que aspira a ser justa y cabal. Ya se ha avanzado con paso firme: nueve categorías de manejo han sido delineadas con la precisión de quien traza los límites de un reino, nueve órdenes distintas que custodian la diversidad como nueve órdenes religiosas custodian la fe. Mas no basta con la enumeración ni con el decreto; es menester revisar esta clasificación con ojo crítico y mano temblorosa, pues el sistema debe cumplir, bajo pena de esterilidad, con las funciones augustas que le fueron encomendadas desde su creación:
 
-    - Conservar y desarrollar integralmente los recursos naturales y culturales de las áreas protegidas, para que no sean meros sepulcros de verdor, sino altares vivos donde la vida se renueve sin cesar.
-    - Asegurar la conservación de los ecosistemas naturales, esos prodigiosos tapices tejidos por el tiempo, la lluvia y el sol, que no admiten rasgadura ni parche.
-    - Establecer y promover mecanismos de coordinación y cooperación entre instituciones, para que la voluntad del Estado no sea un coro de voces discordantes, sino una sinfonía donde cada instrumento conozca su parte.
-    - Promover y apoyar gestiones de cooperación, coordinación y asistencia técnica en la zona de amortiguamiento de manera sostenible, para que el anillo protector que rodea cada santuario no sea una línea muerta, sino un cinturón vivo de colaboración y prudencia.
-    - Desarrollar oportunidades para el uso sostenible de los recursos naturales, de modo que el hombre no sea saqueador sino mayordomo, y que la riqueza de la tierra se renueve en vez de agotarse.
-    - Y, finalmente, promover y desarrollar programas de extensión comunal y educación ambiental, para que el saber no quede encerrado en oficinas ni en libros polvorientos, sino que descienda a las aldeas, a las manos callosas, a los ojos de los niños, y se convierta en costumbre, en reverencia, en la nueva liturgia que el pueblo hondureño ofrezca a la creación.
+- Conservar y desarrollar integralmente los recursos naturales y culturales de las áreas protegidas, para que no sean meros sepulcros de verdor, sino altares vivos donde la vida se renueve sin cesar.
+- Asegurar la conservación de los ecosistemas naturales, esos prodigiosos tapices tejidos por el tiempo, la lluvia y el sol, que no admiten rasgadura ni parche.
+- Establecer y promover mecanismos de coordinación y cooperación entre instituciones, para que la voluntad del Estado no sea un coro de voces discordantes, sino una sinfonía donde cada instrumento conozca su parte.
+- Promover y apoyar gestiones de cooperación, coordinación y asistencia técnica en la zona de amortiguamiento de manera sostenible, para que el anillo protector que rodea cada santuario no sea una línea muerta, sino un cinturón vivo de colaboración y prudencia.
+- Desarrollar oportunidades para el uso sostenible de los recursos naturales, de modo que el hombre no sea saqueador sino mayordomo, y que la riqueza de la tierra se renueve en vez de agotarse.
+- Y, finalmente, promover y desarrollar programas de extensión comunal y educación ambiental, para que el saber no quede encerrado en oficinas ni en libros polvorientos, sino que descienda a las aldeas, a las manos callosas, a los ojos de los niños, y se convierta en costumbre, en reverencia, en la nueva liturgia que el pueblo hondureño ofrezca a la creación.
 
 Así, entre la tinta del decreto y la savia del mangle, entre el papel membretado y la raíz que se aferra al lodo, Honduras ha alzado este gran edificio de protección que, si bien aún inconcluso en sus torres y en sus cúpulas, ya muestra la ambición de ser digno de la magnificencia natural que pretende guardar. Que el tiempo y la voluntad perseverante no lo dejen en ruinas, sino que lo eleven, como se eleva el incienso, hacia la eternidad que la tierra merece.
 
@@ -288,30 +288,30 @@ Todo ello, según el documento Estado de la gestión compartida de áreas proteg
 
 ## Referencias Bibliográficas
 
-Alvarado, E. (2011). Plan de manejo del Parque Nacional Blanca Jeannette Kawas Fernández 2012-2024. PROLANSATE/PROCORREDOR.
-BOX, et al. (2009). Evaluación de las prácticas pesqueras en pesquerías de pequeña escala del Golfo de Fonseca, Honduras. Recomendaciones para el manejo.
-CONAGUA. (2010). Guía para la identificación de actores claves. http://www.conagua.gob.mx/CONAGUA07/Noticias/IAC.pdf
-DIGEPESCA. (2005). Informe de evaluación y ordenación de recursos pesqueros en el Golfo de Fonseca, Honduras.
-Flores, et al. (s.f.). Ecosistemas acuáticos costeros: importancia, retos y prioridades para su conservación. México D.F.
-ICF/DAP. (2015a). Diagnóstico biofísico del SAPZsurH. Marcovia, Choluteca.
-ICF/DAP. (2015b). Diagnóstico socioeconómico del SAPZsurH. Marcovia, Choluteca.
-ICF/DAP. (2014). Guía para la elaboración de planes de manejo en las áreas protegidas del SINAPH. Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre/Departamento de Áreas Protegidas. Tegucigalpa.
-ICF. (2011). Manual de normas técnico-administrativas para el manejo y administración de las áreas protegidas. Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre/Sección de Estadísticas del Centro de Información y Patrimonio Forestal. Tegucigalpa.
-ICF. (2010a). Plan de manejo del Parque Nacional Marino, Archipiélago del Golfo de Fonseca.
-ICF. (2010b). Plan de manejo del Área de Usos Múltiples, Cerro Guanacaure.
-ICF. (2005a). Plan de manejo del Área de Manejo Hábitat/Especie, Bahía de San Lorenzo.
-ICF. (2005b). Plan de manejo del Área de Manejo Hábitat/Especie, El Jicarito.
-ICF. (2005c). Plan de manejo del Área de Manejo Hábitat/Especie, La Berbería.
-ICF. (2005d). Plan de manejo del Área de Manejo Hábitat/Especie, Las Iguanas-Punta Condega.
-ICF. (2005e). Plan de manejo del Área de Manejo Hábitat/Especie, Los Delgaditos.
-ICF. (2005f). Plan de manejo del Área de Manejo Hábitat/Especie, San Bernardo.
-ICF. (2004). Plan de manejo del Área de Usos Múltiples, Isla del Tigre.
-ICF. (2014). Proceso plan de manejo del Área de Manejo Hábitat/Especie, Bahía de Chismuyo.
-Melgar, G. (2010). Plan de desarrollo regional con enfoque de ordenamiento territorial: Región de Desarrollo 13 - Golfo de Fonseca.
-Plan de manejo del Área de Manejo de Hábitat por Especie Bahía de Chismuyo 2014-2026. (2014).
-PROARCA/APM. AFE-COHDEFOR. (2004). Plan de manejo Bahía de Chismuyo. Programa Ambiental Regional para Centroamérica, Componente de Áreas Protegidas y Mercadeo Ambiental. Espinal, Mario. Guatemala, Guatemala.
-Salgado, L. (2011). Evaluación de potencialidades de turismo sostenible en las áreas protegidas marino-costeras del Golfo de Fonseca, Honduras.
-SEPLAN (Secretaría Técnica de Planificación y Cooperación Externa). (2013). Perfil regional del Golfo de Fonseca.
+- Alvarado, E. (2011). Plan de manejo del Parque Nacional Blanca Jeannette Kawas Fernández 2012-2024. PROLANSATE/PROCORREDOR.
+- BOX, et al. (2009). Evaluación de las prácticas pesqueras en pesquerías de pequeña escala del Golfo de Fonseca, Honduras. Recomendaciones para el manejo.
+- CONAGUA. (2010). Guía para la identificación de actores claves. http://www.conagua.gob.mx/CONAGUA07/Noticias/IAC.pdf
+- DIGEPESCA. (2005). Informe de evaluación y ordenación de recursos pesqueros en el Golfo de Fonseca, Honduras.
+- Flores, et al. (s.f.). Ecosistemas acuáticos costeros: importancia, retos y prioridades para su conservación. México D.F.
+- ICF/DAP. (2015a). Diagnóstico biofísico del SAPZsurH. Marcovia, Choluteca.
+- ICF/DAP. (2015b). Diagnóstico socioeconómico del SAPZsurH. Marcovia, Choluteca.
+- ICF/DAP. (2014). Guía para la elaboración de planes de manejo en las áreas protegidas del SINAPH. Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre/Departamento de Áreas Protegidas. Tegucigalpa.
+- ICF. (2011). Manual de normas técnico-administrativas para el manejo y administración de las áreas protegidas. Instituto Nacional de Conservación y Desarrollo Forestal, Áreas Protegidas y Vida Silvestre/Sección de Estadísticas del Centro de Información y Patrimonio Forestal. Tegucigalpa.
+- ICF. (2010a). Plan de manejo del Parque Nacional Marino, Archipiélago del Golfo de Fonseca.
+- ICF. (2010b). Plan de manejo del Área de Usos Múltiples, Cerro Guanacaure.
+- ICF. (2005a). Plan de manejo del Área de Manejo Hábitat/Especie, Bahía de San Lorenzo.
+- ICF. (2005b). Plan de manejo del Área de Manejo Hábitat/Especie, El Jicarito.
+- ICF. (2005c). Plan de manejo del Área de Manejo Hábitat/Especie, La Berbería.
+- ICF. (2005d). Plan de manejo del Área de Manejo Hábitat/Especie, Las Iguanas-Punta Condega.
+- ICF. (2005e). Plan de manejo del Área de Manejo Hábitat/Especie, Los Delgaditos.
+- ICF. (2005f). Plan de manejo del Área de Manejo Hábitat/Especie, San Bernardo.
+- ICF. (2004). Plan de manejo del Área de Usos Múltiples, Isla del Tigre.
+- ICF. (2014). Proceso plan de manejo del Área de Manejo Hábitat/Especie, Bahía de Chismuyo.
+- Melgar, G. (2010). Plan de desarrollo regional con enfoque de ordenamiento territorial: Región de Desarrollo 13 - Golfo de Fonseca.
+- Plan de manejo del Área de Manejo de Hábitat por Especie Bahía de Chismuyo 2014-2026. (2014).
+- PROARCA/APM. AFE-COHDEFOR. (2004). Plan de manejo Bahía de Chismuyo. Programa Ambiental Regional para Centroamérica, Componente de Áreas Protegidas y Mercadeo Ambiental. Espinal, Mario. Guatemala, Guatemala.
+- Salgado, L. (2011). Evaluación de potencialidades de turismo sostenible en las áreas protegidas marino-costeras del Golfo de Fonseca, Honduras.
+- SEPLAN (Secretaría Técnica de Planificación y Cooperación Externa). (2013). Perfil regional del Golfo de Fonseca.
 
 **Nota sobre la ordenación APA (7ª ed.)**: Las referencias se ordenan alfabéticamente por el primer elemento de la entrada (apellido del autor o entidad corporativa). Cuando hay varias obras del mismo autor/entidad en el mismo año, se distinguen con letras minúsculas (a, b, c…) después del año. Las entradas sin autor se ordenan por título (ignorando artículos como “El”, “La”). Las obras sin fecha se indican con (s.f.). 
 
