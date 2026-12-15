@@ -10,7 +10,6 @@ categories:
 tags:
   - opinion
   - choluteca
-  - feature
 draft: false
 ---
 _Por Oscar Sierra-Pandolfi_
