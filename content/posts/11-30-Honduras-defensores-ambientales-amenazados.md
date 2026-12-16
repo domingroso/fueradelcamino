@@ -1,9 +1,9 @@
 ---
 title: "Honduras: donde 20 defensores ambientales fueron amenazados de muerte entre 2015 y 2025"
 date: 2026-11-30T08:10:05+07:00
-slug: /honduras-defensores-ambientales-amenazados/
+slug: /defensores-amenazados/
 description: Por José Onorio Cruz
-image: images/mineria-el-corpus-2.jpeg
+image: images/el-corpus-2.jpeg
 caption: Foto por José Onorio Cruz
 categories:
   - reportajes
@@ -18,6 +18,10 @@ La minería, las plantas fotovoltaicas y el turismo cercan a las comunidades del
 
 Quienes viven en el sur de Honduras son testigos de que ahí donde el extractivismo llega con la promesa de llevar desarrollo, provoca grietas. Las concesiones del sur son el recordatorio más crudo de que ahí donde el oro sale en camiones, el agua es contaminada y las promesas de consulta previa y licencia ambiental se quedan en papeles que nadie hace cumplir.
 
+![Quejas ante el CONADEH por año](images/defensores-amenazados1.png)
+
+![Amenazas de muerte](images/defensores-amenazados2.png)
+
 Cuando quienes habitan las zonas donde esos recursos son extraídos protestan o se oponen a nuevos proyectos de extracción, empiezan las amenazas y la persecución judicial. Según datos del Comisionado Nacional de los Derechos Humanos de Honduras (CONADEH) entre 2015 y 2025, recibió 32 quejas presentadas por personas defensoras del territorio por diferentes modalidades violatorias, entre las que la más frecuente ha sido la amenaza de muerte, según datos a los que tuvo acceso Fuera del Camino.
 
 El Congreso Nacional de la República aprobó en febrero del 2025, la Ley Especial para la Protección de Defensoras y Defensores del Ambiente (Decreto Legislativo que reforma y amplía la ley de 2015). Esta norma incluye explícitamente a los defensores ambientales, obliga al Estado a implementar programas de alerta temprana y prevención en zonas de conflicto socioambiental, promueve el reconocimiento de su labor y busca prevenir riesgos. Incluye a periodistas que cubren temas ambientales. Sin embargo, organizaciones como Contra Corriente y la Plataforma por la Defensa de la Tierra y el Territorio la han calificado de “simulación legislativa” o “compromisos a medias”: no adopta el Acuerdo de Escazú, no resuelve el financiamiento del mecanismo y no crea tribunales ambientales especializados.
@@ -26,6 +30,8 @@ El Acuerdo de Escazú (ratificado por Honduras en 2022, pero con implementación
 
 Sin embargo, de las 20 amenazas de muerte por las que se presentaron quejas ante el CONADEH entre 2015 y 2025, solamente un caso ha sido cerrado.
 
+![Estado de denuncoas](images/defensores-amenazados3.png)
+
 ## La realidad ambiental
 
 Choluteca no es un paraíso verde. Es un testimonio de resistencia, donde la naturaleza se dobla, pero no se rompe del todo, donde el sol quema para recordar que la vida aquí se gana gota a gota. El departamento respira un aire caliente y polvoriento, con manglares que susurran contra el golfo y sierras que guardan silencio. Pero bajo esa quietud late la amenaza del cambio. Menos lluvia, más calor, ecosistemas que se desplazan o desaparecen. Choluteca, al final, no es sólo geografía: es un recordatorio de que en el trópico seco la abundancia es ilusión y la sequía, la verdad más antigua.
@@ -33,6 +39,9 @@ Choluteca no es un paraíso verde. Es un testimonio de resistencia, donde la nat
 En la zona sur, donde el sol funde la línea transversal del horizonte y el aire caliente se enrosca en los huesos, la defensa del medio ambiente ha dejado de ser una gesta romántica para convertirse en un expediente judicial de alto calibre.
 
 En el departamento de Valle, los casos de judicialización suelen girar en torno a la recuperación de tierras y la defensa de los manglares frente a proyectos extractivos o fotovoltaicos. Criminalización a defensores en zonas como la Península de Zacate Grande quienes han enfrentado décadas de expedientes ensangrentados. Se les acusa de usurpación por defender el acceso a playas.
+
+![Península de Zacate Grande](images/defensores-amenazados4.webp "Península de Zacate Grande está al sur de Honduras. Desde ahí se tiene acceso al Golfo de Fonseca a través de la bahía de San Lorenzo. Imagen de Google Maps")
+*Península de Zacate Grande está al sur de Honduras. Desde ahí se tiene acceso al Golfo de Fonseca a través de la bahía de San Lorenzo. Imagen de Google Maps.*
 
 En departamentos donde la pobreza alcanza al 63 % de la población y el corredor seco estrangula la existencia, la tierra es el único asidero. Sin embargo, para los defensores de la península de Zacate Grande o los pescadores que custodian el mangle y las playas, la ley se ha vuelto una geografía fragmentada.
 
@@ -46,11 +55,17 @@ Abel Pérez, María Hernández, Oneyda Cardenas, Jessica Cruz, Santos Hernández
 
 Pero esa situación, no solo se vive en Zacate Grande, también ocurre en Namasigüe, como lo testimonia Darwin Pineda, miembro de la   Plataforma de Comunidades Afectadas por las Industrias Extractivas en el sur de Honduras. Quien asegura que tuvieron 32 personas criminalizadas por la empresa fotovoltaica Scatec Solar y que ahora son solamente nueve: «No, vamos a reconciliarnos con la empresa porque aquí quien nos ha venido a dañar la estabilidad comunitaria ha sido la empresa fotovoltaica Scatec Solar, aquí en Namasigüe. Estamos hablando de don Leonardo Amador, Marlén Pastrana, Don Erasmo Pastrana, Anselma Escobar, Olga Pastrana, Noesis Gómez, Zulema Mendoza, y una persona que tuvo que salir del país porque fue hostigado y que lo amenazaron a muerte, que fue el compañero Félix Pastrana”.
 
+![Foto por José Onorio Cruz](images/defensores-amenazados5.webp "Un joven descansa bajo la sombra de un jícaro cerca del parque fotovoltaico Los Prados. Foto José Onorio Cruz")
+*Un joven descansa bajo la sombra de un jícaro cerca del parque fotovoltaico Los Prados. Foto José Onorio Cruz*
+
 Por su parte, Fidelina Pérez, coordinadora del Movimiento Ambientalista Social del Sur por la Vida (MASSVIDA), confirma que los defensores judicializados en el municipio de Namasigüe son ocho y que llevan siete años yendo a firmar a los juzgados, mientras que el proyecto contra el que protestaron “continúa ahí”. Desde MASSVIDA temen que con el actual gobierno se reactiven las acusaciones. El movimiento considera que las empresas fotovoltaicas dañan el medio ambiente y la vida a su alrededor. Eso ha motivado a MASSVIDA a acompañar a las personas que han sido judicializadas. El 4 de enero pasado se cumplieron 10 años desde las primeras protestas y en diciembre se tuvo una audiencia en la que se esperaba que se le suspendiera la medida de ir cada semana a firmar al juzgado.
 
 Pérez explica: “Pretendíamos que se le suspendiera, para que firmaran una vez al mes. Eso más bien nos afectó porque es más fácil ir de Los Prados a Choluteca que ir de Los Prados a Namasigüe, y los trasladaron para Namasigüe que les queda mucho más difícil. Si van para Choluteca solo abordan un bus y para ir para Namasigüe tienen que abordar tres medios de transporte. Entonces, es más difícil ahora”.
 
 Los diferentes conflictos que se han dado en la zona han dejado a las personas defensoras enfrentado la justicia como lo manifiesta, German Chirinos: “El número de defensores se mantiene, la criminalización sí aumentó un poco en el tema de las luchas por el acceso a la tierra de la zona de El Tulito, también hubo un conflicto por parte de las empresas azucareras. Hay tres o cuatro personas en la cárcel”. Chirinos asegura que la minería continúa generando conflictos y que las autoridades “nunca quisieron tomar decisiones contundentes”.
+
+![Mapa de Namasigüe](images/defensores-amenazados6.webp "Los habitantes de Choluteca, Namasigüe, El Corpus y El Triunfo enfrentan acusaciones por «usurpación» cada vez que se oponen a la minería y la instalación de plantas fotovoltaicas. Imagen Google Earth")
+*Los habitantes de Choluteca, Namasigüe, El Corpus y El Triunfo enfrentan acusaciones por «usurpación» cada vez que se oponen a la minería y la instalación de plantas fotovoltaicas. Imagen Google Earth*
 
 En el caso de la minería en El Corpus y Nacaome, donde hay declaraciones municipales que la prohíben, la explotación continúa. “Nos hemos reunido con todo mundo para evitar que se siga dando esto, pero no hemos podido encontrar a las autoridades para que se pueda aplicar la normativa”, agrega Chirinos.
 
@@ -102,7 +117,7 @@ La casa era conocida porque tenía prácticamente un bosque pequeño en toda su 
 
 En 2006, Dalila Pinel, la dueña de la casa, presentaba denuncias ante los medios escritos de Honduras. Para 2024, decidió vender su casa. Entonces, Baquedano sintió miedo y pensó: “Aquí esta gente ya nadie la va a poder parar», refiriéndose a la empresa Cerros del Sur. Entonces decidió: “Tengo que hacer algo».
 
-![Año 2024 minería El Corpus](https://www.youtube.com/shorts/cyKCtDj6hNs)
+{{< youtube cyKCtDj6hNs >}}
 
 ## Las consecuencias de defender el territorio
 
@@ -123,6 +138,8 @@ En el sur de Honduras, defender el medio ambiente no es un acto de heroísmo sin
 Él recuerda que hasta el año 2000, él y sus vecinos vivían una vida tranquila, “normal”, dedicándose a diferentes actividades. Pero todo cambió cuando el club social Coyolito empezó a crecer y vieron cómo esto afectó sus vidas y su trabajo.
 
 “Hoy en día la faena pesquera no es lo suficiente para el sostén diario de la familia, es decir, nadie puede vivir con 5 libras de pescado que saque al día”, asegura. Canales se involucró tanto en la defensa de los recursos naturales de Zacate Grande que las constantes visitas a juzgados y la preocupación por diferentes demandas y acusaciones deterioraron tanto su salud que desarrolló diabetes.
+
+![Mural emisora La Voz de Zacate Grande](images/defensores-amenazados7.jpeg)
 
 El CONADEH, en su informe de labores 2025, reconoce que “la combinación de concentración territorial; recurrencia de ataques, hostigamiento y detenciones; presencia de hechos letales; y, señalamiento reiterado de actores estatales (principalmente policiales), configura un riesgo estructural para la defensa de derechos en asuntos agrarios, territoriales y ambientales”.
 

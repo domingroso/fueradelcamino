@@ -3,7 +3,7 @@ title: "La frágil línea del mar: Manejo de áreas protegidas en el Golfo de Fo
 date: 2026-12-13T08:10:05+07:00
 slug: /zonas-protegidas/
 description: Por José Onorio Cruz
-image: golfo-de-fonseca.jpg
+image: images/golfo1.jpg
 caption: Foto por José Onorio Cruz
 categories:
   - reportajes
@@ -27,7 +27,7 @@ Mientras caminaba por la orilla, con el barro pegado a las botas y el olor a man
 
 Y sin embargo, en medio de tanta fragilidad, el mangle sigue en pie, con sus raíces entrelazadas como manos que se niegan a soltar. Tal vez ahí radique la última lección: que la verdadera protección no se decreta solo con tinta y sello, sino que se defiende con las mismas manos que recogen el cangrejo y tejen la red. Yo, testigo tardío de esta lucha silenciosa, me quedé mirando el horizonte donde el Golfo se funde con el cielo, y sentí que, al fin y al cabo, la verdadera área protegida es la que aún late en el pecho de quienes dependen de ella para no desaparecer.
 
-![Mapa de la zona](zonas-protegidas1.png)
+![Mapa de la zona](images/zonas-protegidas1.png)
 
 Llegué al Golfo de Fonseca cuando el sol ya ardía como brasa caída del cielo, y el aire traía ese olor espeso a sal, a mangle podrido y a promesas rotas que sube desde las raíces mismas de la tierra. No era un viaje de turista ni de científico de gabinete; era un descenso a pie y en lancha por los límites que el papel y el sello han trazado sobre el agua y la maraña, límites que el mangle ignora y los hombres violan con machete y silencio cómplice. Llevaba conmigo mapas viejos, fotocopias arrugadas del SINAPH, decretos que amarilleaban como hojas de otoño y una brújula que parecía burlarse de mí cada vez que la aguja temblaba ante la vastedad líquida del golfo.
 
@@ -55,30 +55,30 @@ FUENTE [^1]
 
 **MAPA.1.Golfo de Fonseca**
 
-![Golfo de Fonseca](zonas-protegidas-mapa1.png)
+![Golfo de Fonseca](images/zonas-protegidas-mapa1.png)
 
 **Mapa.2. San Lorenzo**
 
-![San Lorenzo](zonas-protegidas-mapa2.png)
+![San Lorenzo](images/zonas-protegidas-mapa2.png)
 
 **Mapa.3. San Bernando**
 
-![San Bernardo](zonas-protegidas-mapa3.png)
+![San Bernardo](images/zonas-protegidas-mapa3.png)
 
 **Mapa.4.  Isla del Tigre**
 
-![Isla del Tigre](zonas-protegidas-mapa4.png)
+![Isla del Tigre](images/zonas-protegidas-mapa4.png)
 
 **Mapa.5.  Punta Condega**
 
-![Punta Condega](zonas-protegidas-mapa5.png)
+![Punta Condega](images/zonas-protegidas-mapa5.png)
 
 Al Norte: Con la zona montañosa de Goascorán, San Lorenzo, El Corpus y Santa Ana de Yusguare.
 Al Sur: Con el Océano Pacífico en el Golfo de Fonseca y la República de Nicaragua.
 Al Este: Con los municipios del Triunfo, El Corpus y la República de Nicaragua.
 Al Oeste: Con la República de El Salvador
 
-![Distribución de las áreas protegidas del subsistema por Municipio](zonas-protegidas-cuadro2.png)
+![Distribución de las áreas protegidas del subsistema por Municipio](images/zonas-protegidas-cuadro2.png)
 
 El acceso a estas áreas protegidas —esas diez manchas verdes que el Estado ha jurado custodiar— no se hace por autopistas anchas ni por portales de mármol; se hace por dos vías humildes, casi clandestinas, que revelan más de la fragilidad del sistema que cualquier informe oficial. La primera es la red de caminos secundarios que se despliegan desde la carretera Panamericana como venas capilares que se pierden en el barro. Son senderos de tierra roja y grava suelta, angostos, llenos de baches que el agua de las lluvias convierte en trampas, puentes de madera carcomida que crujen bajo el peso de una moto o de un camión destartalado. Por ellos se llega a nueve de las diez áreas protegidas: Bahía de San Lorenzo, Bahía de Chismuyo, Los Delgaditos, Las Iguanas-Punta Condega, San Bernardo, La Berbería, El Jicarito, Guanacaure y las que se extienden en la costa continental. Solo queda excluida La Isla del Tigre, esa joya solitaria que el mar defiende con más eficacia que cualquier decreto.
 
@@ -90,7 +90,7 @@ Pero estas dos vías —la terrestre de caminos secundarios y la marítima de la
 
 Cerré la libreta cuando la lancha atracó en un muelle de madera carcomida en la Isla del Tigre. El sol se hundía ya tras las islas, y el agua del golfo se volvía negra y quieta. Sabía que la cartografía de las zonas protegidas no termina en los accesos terrestres ni marítimos; termina —o empieza— en el barro, en la sal, en la raíz que se niega a morir aunque la tala siga avanzando. Y yo, testigo con botas embarradas y libreta arrugada, seguí anotando, porque escribir es también una forma de resistir cuando los caminos oficiales se convierten en otra forma de abandono.
 
-![Tipos de ecosistemas en Honduras](zonas-protegidas-cuadro3.png)
+![Tipos de ecosistemas en Honduras](images/zonas-protegidas-cuadro3.png)
 
 No era un viaje de turista ni de científico de gabinete; era un descenso a pie y en lancha por los esteros y las costas donde el mangle se alza como una catedral sumergida, con sus raíces entrelazadas formando bóvedas que el agua besa y el hombre hiere. Llevaba conmigo los decretos amarillentos del SINAPH, los mapas que trazan polígonos verdes como si la tinta pudiera contener la marea, y una libreta que ya olía a salitre y a sudor.
 
@@ -108,7 +108,7 @@ La cartografía oficial dibuja estas zonas con precisión quirúrgica: polígono
 
 Cerré la libreta cuando la lancha atracó en un muelle de madera carcomida en la Isla del Tigre. El sol se hundía ya tras las islas, y el agua del golfo se volvía negra y quieta. Sabía que la cartografía de las zonas protegidas no termina en los accesos terrestres ni marítimos; termina —o empieza— en el barro, en la sal, en la raíz que se niega a morir aunque la camaronera siga avanzando. Y yo, testigo con botas embarradas y libreta arrugada, seguí anotando, porque escribir es también una forma de resistir cuando la protección oficial se convierte en otra forma de abandono.
 
-![Número de áreas protegidas por categoría de manejo y extensión](zonas-protegidas2.png)
+![Número de áreas protegidas por categoría de manejo y extensión](images/zonas-protegidas2.png)
 
 Un área protegida es definida como un área de tierra y/o mar especialmente consagrada a la protección y el mantenimiento de la diversidad biológica, así como de los recursos naturales y culturales asociados. Un aspecto sumamente importante para el desempeño efectivo del SINAPH lo constituye el desarrollo de una categorización funcional de las áreas protegidas existentes.  En la aurora misma de la legislación ambiental, cuando la Ley General del Ambiente alzó su voz como un edicto soberano sobre la vastedad de la tierra hondureña, se erigió el sistema de áreas protegidas como un gran tabernáculo de la naturaleza, un santuario múltiple y sagrado donde se custodian, bajo el manto de la norma, las reservas de la biosfera, los parques nacionales, los refugios de vida silvestre, los monumentos naturales, las reservas biológicas, las reservas antropológicas, las islas que emergen del territorio nacional como altares flotantes y cuantas otras categorías de manejo fueren menester instituir para que el verdor no perezca y el silencio de las selvas no se quiebre en vano. En este gran retablo jurídico, donde cada figura se ordena con la pompa de un retablo barroco, se enumeran con solemnidad las especies de protección: el área productora de agua, que brota como vena oculta en la montaña y se convierte en arteria de vida para los valles sedientos; la reserva natural privada, ese reducto donde la voluntad individual se une a la voluntad eterna de la conservación; y el monumento cultural, que guarda en su piedra y en su recuerdo la memoria de los hombres que fueron antes que nosotros, y que aún hablan desde el polvo.
 
@@ -188,7 +188,7 @@ De modo que las Áreas Protegidas, lejos de ser fortalezas inexpugnables, se mue
 
 **Mapa.5. Ecosistemas**
 
-![Ecosistemas](zonas-protegidas3.png)
+![Ecosistemas](images/zonas-protegidas3.png)
 
 ## Sistema agropecuario
 
@@ -204,7 +204,7 @@ De modo que en estos terrenos agrícolas, donde el hombre ha impuesto su orden g
  
 **Mapa.6. amenazas**
 
-![Amenazas](zonas-protegidas4.png)
+![Amenazas](images/zonas-protegidas4.png)
 
 En el vasto y salobre teatro del Golfo de Fonseca, donde el mar se entrelaza con la tierra como un amante celoso y cruel, el Archipiélago emerge cual constelación de altares flotantes, islotes que el tiempo ha esculpido con paciencia milenaria y que el hombre contempla con mezcla de reverencia y codicia. Allí, en esas pequeñas porciones de suelo rodeadas de agua, la vegetación natural se revela no como un caos disperso, sino como un banco genético común, un tesoro repetido y compartido que las olas y los vientos han distribuido con mano pródiga y equitativa.
 
@@ -218,7 +218,7 @@ Así, en el Archipiélago del Golfo de Fonseca, la flora no es mero adorno ni ca
 
 **Mapa.7.  Objetos de conservación terrestre**
 
-![Objetoss de conservación terrestre](zonas-protegidas5.png)
+![Objetoss de conservación terrestre](images/zonas-protegidas5.png)
 
 **Cerro Guanacaure2[^2]**
 
@@ -246,7 +246,7 @@ En los esteros domina el mangle rojo (Rhizophora mangle), que forma rodales rela
 
 Así, en este Golfo donde la vida se defiende con raíces entrelazadas y alas que cruzan el cielo, la flora y la fauna forman un gran retablo de resistencia y fragilidad. Cada especie nombrada —desde el indio desnudo hasta el mangle rojo, desde la garza que vuela hasta el lagarto que se oculta— es un testimonio vivo de que la protección no es solo decreto ni mapa, sino un pacto diario entre la tierra y quienes aún saben mirarla con ojos de asombro. Y mientras el sol quema la superficie y la marea lame las raíces, estos ecosistemas siguen respirando, siguen resistiendo, siguen siendo, aunque la mano del hombre amenace con borrarlos del canto del mundo.
 
-![Cuadro de Riesgo](zonas-protegidas6.png)
+![Cuadro de Riesgo](images/zonas-protegidas6.png)
 
 En el gran retablo jurídico y ecológico que la Ley ha tendido sobre el Golfo de Fonseca, como un manto de seda y de hierro a un tiempo, se alza la Norma de Uso para el Área de Uso Sostenible de Recursos Intensiva con la solemnidad de un edicto grabado en basalto y en conciencia. No es mera lista de prohibiciones ni catálogo frío de permisos; es un pacto solemne entre la tierra herida y la mano del hombre que aún pretende no ser verdugo.
 
@@ -264,7 +264,7 @@ Dentro del Área Bajo Consideración Especial —predio colindante con uso ganad
 
 Y en la Subzona de Uso Público, donde se congregan las playas turísticas, los senderos acuáticos, las áreas de acampar, los centros de visitantes y otros atractivos que el turismo reclama, la visitación puede realizarse durante todo el año, pero siempre bajo normas estrictas de uso y manejo. Solo en las playas que sirven de sitio de anidación para la tortuga marina se aplicará la veda anual, definida en el plan de protección o por disposición de las autoridades correspondientes. Esta zona cubre un total de trescientas cincuenta y una hectáreas con dieciocho áreas, equivalentes al 0.43 % del territorio, pequeño pero precioso reducto donde el hombre puede contemplar la creación sin destruirla del todo. Así, en este Golfo donde la sal y la savia se disputan el dominio, las normas no son meras líneas de texto; son murallas frágiles alzadas contra la voracidad y la necesidad, pactos temblorosos entre la tierra que aún respira y el hombre que aún puede elegir no ser su sepulturero. Que la tinta del decreto no se desvanezca en el viento, y que la mano que escribe sepa que cada palabra pesa como una raíz que se aferra al lodo para no dejar morir lo que aún vive.
 
-![Actividades](zonas-protegidas7.png)
+![Actividades](images/zonas-protegidas7.png)
 
 ## Marco de leyes hondureñas
 

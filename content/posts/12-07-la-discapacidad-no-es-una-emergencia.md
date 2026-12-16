@@ -3,7 +3,7 @@ title: "La discapacidad no es una emergencia"
 date: 2026-12-07T09:39:05+07:00
 slug: /discapacidad-no-es-emergencia/
 description: La exclusión sí es un riesgo que debemos transformar
-image: images/mangles.jpg
+image: images/mangle.jpg
 caption: Foto por José Onorio Cruz
 categories:
   - reportajes

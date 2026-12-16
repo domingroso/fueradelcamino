@@ -3,7 +3,7 @@ title: "Salir del atraso implica tomar otro camino"
 date: 2026-12-15T08:10:05+07:00
 slug: /salir-del-atraso/
 description: Por Saturnino Calix Euceda
-image: golfo-de-fonseca.jpg
+image: images/barca.jpg
 caption: Foto por José Onorio Cruz
 categories:
   - reportajes
